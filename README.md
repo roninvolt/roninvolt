@@ -46,24 +46,6 @@
 
   <img src="assets/divider.svg" width="100%" alt="" />
 
-  <!-- Portfolio Project Cards -->
-  <p>
-    <a href="https://roninvolt.vercel.app/#projects"><img src="assets/cards/closet-ai.svg" width="272" alt="Closet AI" /></a>
-    &nbsp;
-    <a href="https://github.com/roninvolt/AI-Code-Reviewer"><img src="assets/cards/ai-code-reviewer.svg" width="272" alt="AI Code Reviewer" /></a>
-    &nbsp;
-    <a href="https://roninvolt.vercel.app/#projects"><img src="assets/cards/ai-health-diagnosis.svg" width="272" alt="AI Health Diagnosis" /></a>
-  </p>
-  <p>
-    <a href="https://roninvolt.vercel.app/#projects"><img src="assets/cards/mushroom-classification.svg" width="272" alt="Mushroom Classifier" /></a>
-    &nbsp;
-    <a href="https://roninvolt.vercel.app/#projects"><img src="assets/cards/warehouse-management.svg" width="272" alt="AI Warehouse" /></a>
-    &nbsp;
-    <a href="https://github.com/roninvolt/Xalven"><img src="assets/cards/xalven.svg" width="272" alt="Xalven Assistant" /></a>
-  </p>
-
-  <img src="assets/divider.svg" width="100%" alt="" />
-
   <!-- Visual Stats & Streak (Obsidian & Crimson Theme) -->
   <p>
     <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=roninvolt&show_icons=true&hide_border=true&bg_color=0d1117&title_color=e5484d&icon_color=c4302b&text_color=c9d1d9&ring_color=c4302b" height="165" alt="GitHub Stats" />
