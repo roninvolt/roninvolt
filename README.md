@@ -1,17 +1,10 @@
 <div align="center">
 
   <a href="https://roninvolt.vercel.app/" target="_blank">
-    <img src="assets/banner.png" alt="Roninvolt" width="100%" />
+    <img src="assets/banner.svg" alt="Roninvolt — Powered by caffeine and mildly optimistic error logs." width="100%" />
   </a>
 
   <br/><br/>
-
-  <!-- Animated Profile Avatar -->
-  <a href="https://github.com/roninvolt" target="_blank">
-    <img src="assets/avatar-animated.svg" alt="Volt (@roninvolt)" width="168" height="168" />
-  </a>
-
-  <br/>
 
   <!-- Minimalist Social Icons -->
   <p>
