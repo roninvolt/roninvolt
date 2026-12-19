@@ -14,7 +14,7 @@
     &nbsp;
     <a href="https://linkedin.com/in/varun-developer" target="_blank" title="LinkedIn"><img src="assets/icons/linkedin.svg" width="36" height="36" alt="LinkedIn" /></a>
     &nbsp;
-    <a href="https://zyo.lol/roninvolt" target="_blank" title="Zyo Bio"><img src="assets/icons/zyo.svg" width="36" height="36" alt="Zyo Bio" /></a>
+    <a href="https://guns.lol/roninvolt" target="_blank" title="guns.lol"><img src="assets/icons/guns.svg" width="36" height="36" alt="guns.lol" /></a>
     &nbsp;
     <a href="https://discord.gg/uUjqYU4dRp" target="_blank" title="Discord"><img src="assets/icons/discord.svg" width="36" height="36" alt="Discord" /></a>
     &nbsp;
