@@ -1,4 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 40 40" role="img" aria-label="TEDx Talk">
-  <rect x="0.75" y="0.75" width="38.5" height="38.5" rx="10" fill="#11151c" stroke="#262c36" stroke-width="1.2"/>
-  <rect x="9" y="13" width="22" height="14" rx="4" fill="none" stroke="#e5484d" stroke-width="1.8"/><path d="M18 17L24 20L18 23V17Z" fill="#e5484d"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="40" height="44" viewBox="0 0 40 44" role="img" aria-label="TEDx Talk">
+  <style>
+    .tile {
+      animation: bob 4.2s ease-in-out 0.4s infinite;
+    }
+    .edge {
+      animation: pulse 4.2s ease-in-out 0.4s infinite;
+    }
+    @keyframes bob {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-2.2px); }
+    }
+    @keyframes pulse {
+      0%, 100% { stroke: #262c36; }
+      50% { stroke: #e5484d; stroke-opacity: 0.72; }
+    }
+  </style>
+  <g class="tile" transform="translate(0, 2)">
+    <rect class="edge" x="0.75" y="0.75" width="38.5" height="38.5" rx="10" fill="#11151c" stroke="#262c36" stroke-width="1.15"/>
+    <rect x="9" y="13" width="22" height="14" rx="4" fill="none" stroke="#e5484d" stroke-width="1.8"/><path d="M18 17L24 20L18 23V17Z" fill="#e5484d"/>
+  </g>
 </svg>

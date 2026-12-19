@@ -1,4 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 40 40" role="img" aria-label="guns.lol">
-  <rect x="0.75" y="0.75" width="38.5" height="38.5" rx="10" fill="#11151c" stroke="#262c36" stroke-width="1.2"/>
-  <path d="M17 23L23 17M15.5 18.5L13.5 20.5C12.1 21.9 12.1 24.1 13.5 25.5C14.9 26.9 17.1 26.9 18.5 25.5L20.5 23.5M19.5 16.5L21.5 14.5C22.9 13.1 25.1 13.1 26.5 14.5C27.9 15.9 27.9 18.1 26.5 19.5L24.5 21.5" stroke="#e6edf3" stroke-width="1.7" stroke-linecap="round" fill="none"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="40" height="44" viewBox="0 0 40 44" role="img" aria-label="guns.lol">
+  <style>
+    .tile {
+      animation: bob 4.2s ease-in-out 1.2s infinite;
+    }
+    .edge {
+      animation: pulse 4.2s ease-in-out 1.2s infinite;
+    }
+    @keyframes bob {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-2.2px); }
+    }
+    @keyframes pulse {
+      0%, 100% { stroke: #262c36; }
+      50% { stroke: #c4302b; stroke-opacity: 0.72; }
+    }
+  </style>
+  <g class="tile" transform="translate(0, 2)">
+    <rect class="edge" x="0.75" y="0.75" width="38.5" height="38.5" rx="10" fill="#11151c" stroke="#262c36" stroke-width="1.15"/>
+    <path d="M17 23L23 17M15.5 18.5L13.5 20.5C12.1 21.9 12.1 24.1 13.5 25.5C14.9 26.9 17.1 26.9 18.5 25.5L20.5 23.5M19.5 16.5L21.5 14.5C22.9 13.1 25.1 13.1 26.5 14.5C27.9 15.9 27.9 18.1 26.5 19.5L24.5 21.5" stroke="#e6edf3" stroke-width="1.7" stroke-linecap="round" fill="none"/>
+  </g>
 </svg>
