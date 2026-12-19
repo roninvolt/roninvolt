@@ -37,20 +37,20 @@
 
   <img src="assets/divider.svg" width="100%" alt="" />
 
-  <!-- Image-Based Project Cards -->
+  <!-- Portfolio Project Cards -->
   <p>
-    <a href="https://github.com/roninvolt/AI-Code-Reviewer"><img src="assets/cards/ai-code-reviewer.svg" width="272" alt="AI-Code-Reviewer" /></a>
+    <a href="https://roninvolt.vercel.app/#projects"><img src="assets/cards/closet-ai.svg" width="272" alt="Closet AI" /></a>
     &nbsp;
-    <a href="https://github.com/roninvolt/Ai-Driven-Noise-Reduction"><img src="assets/cards/noise-reduction.svg" width="272" alt="Noise-Reduction" /></a>
+    <a href="https://github.com/roninvolt/AI-Code-Reviewer"><img src="assets/cards/ai-code-reviewer.svg" width="272" alt="AI Code Reviewer" /></a>
     &nbsp;
-    <a href="https://github.com/roninvolt/Voxen-Cloud-Service-Portal"><img src="assets/cards/voxen-cloud.svg" width="272" alt="Voxen-Cloud" /></a>
+    <a href="https://roninvolt.vercel.app/#projects"><img src="assets/cards/ai-health-diagnosis.svg" width="272" alt="AI Health Diagnosis" /></a>
   </p>
   <p>
-    <a href="https://github.com/roninvolt/LocalBiz-AI-Automations"><img src="assets/cards/localbiz-ai.svg" width="272" alt="LocalBiz-AI" /></a>
+    <a href="https://roninvolt.vercel.app/#projects"><img src="assets/cards/mushroom-classification.svg" width="272" alt="Mushroom Classifier" /></a>
     &nbsp;
-    <a href="https://github.com/roninvolt/Xalven"><img src="assets/cards/xalven.svg" width="272" alt="Xalven" /></a>
+    <a href="https://roninvolt.vercel.app/#projects"><img src="assets/cards/warehouse-management.svg" width="272" alt="AI Warehouse" /></a>
     &nbsp;
-    <a href="https://github.com/roninvolt/boutique-bliss"><img src="assets/cards/boutique-bliss.svg" width="272" alt="boutique-bliss" /></a>
+    <a href="https://github.com/roninvolt/Xalven"><img src="assets/cards/xalven.svg" width="272" alt="Xalven Assistant" /></a>
   </p>
 
   <img src="assets/divider.svg" width="100%" alt="" />

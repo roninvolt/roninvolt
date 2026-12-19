@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="276" height="86" viewBox="0 0 276 86" role="img" aria-label="Closet AI">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#11151c"/>
+      <stop offset="100%" stop-color="#0b0e14"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#c4302b"/>
+      <stop offset="100%" stop-color="#c4302b" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.75" y="0.75" width="274.5" height="84.5" rx="12" fill="url(#bg)" stroke="#262c36" stroke-width="1.2"/>
+  <rect x="18" y="0.75" width="84" height="2" rx="1" fill="url(#accent)"/>
+  <g transform="translate(18, 22)">
+    <rect width="42" height="42" rx="10" fill="#161b22" stroke="#2d333b" stroke-width="1"/>
+    <g transform="translate(9, 9)"><path d="M12 4a2 2 0 1 1 2 2v1.2L20 11v2H4v-2l6-3.8" stroke="#e6edf3" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path d="M6 13v5a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2v-5" stroke="#e6edf3" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" fill="none"/></g>
+  </g>
+  <text x="74" y="38" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600" letter-spacing="0.15">Closet AI</text>
+  <text x="74" y="57" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.8" letter-spacing="0.9">GEN AI · STYLING</text>
+  <circle cx="248" cy="54" r="3.4" fill="#3572A5"/>
+  <text x="240" y="57" text-anchor="end" fill="#6e7681" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.2">Python</text>
+  <path d="M248 25l6 0 0 6M254 25l-7 7" stroke="#484f58" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+</svg>
