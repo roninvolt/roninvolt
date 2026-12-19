@@ -8,27 +8,27 @@
 
   <!-- Animated Minimalist Social Icons -->
   <p>
-    <a href="https://roninvolt.vercel.app/" target="_blank" title="Portfolio"><img src="assets/icons/portfolio.svg" width="38" height="42" alt="Portfolio" /></a>
+    <a href="https://roninvolt.vercel.app/" target="_blank" title="Portfolio"><img src="assets/icons/portfolio-v2.svg" width="44" height="48" alt="Portfolio" /></a>
     &nbsp;
-    <a href="https://youtu.be/DzGllFMvwy8" target="_blank" title="TEDx Talk"><img src="assets/icons/tedx.svg" width="38" height="42" alt="TEDx Talk" /></a>
+    <a href="https://youtu.be/DzGllFMvwy8" target="_blank" title="TEDx Talk"><img src="assets/icons/tedx-v2.svg" width="44" height="48" alt="TEDx Talk" /></a>
     &nbsp;
-    <a href="https://linkedin.com/in/varun-developer" target="_blank" title="LinkedIn"><img src="assets/icons/linkedin.svg" width="38" height="42" alt="LinkedIn" /></a>
+    <a href="https://linkedin.com/in/varun-developer" target="_blank" title="LinkedIn"><img src="assets/icons/linkedin-v2.svg" width="44" height="48" alt="LinkedIn" /></a>
     &nbsp;
-    <a href="https://guns.lol/roninvolt" target="_blank" title="guns.lol"><img src="assets/icons/guns.svg" width="38" height="42" alt="guns.lol" /></a>
+    <a href="https://guns.lol/roninvolt" target="_blank" title="guns.lol"><img src="assets/icons/guns-v2.svg" width="44" height="48" alt="guns.lol" /></a>
     &nbsp;
-    <a href="https://discord.gg/uUjqYU4dRp" target="_blank" title="Discord"><img src="assets/icons/discord.svg" width="38" height="42" alt="Discord" /></a>
+    <a href="https://discord.gg/uUjqYU4dRp" target="_blank" title="Discord"><img src="assets/icons/discord-v2.svg" width="44" height="48" alt="Discord" /></a>
     &nbsp;
-    <a href="mailto:kjvarunkrish@gmail.com" title="Email"><img src="assets/icons/email.svg" width="38" height="42" alt="Email" /></a>
+    <a href="mailto:kjvarunkrish@gmail.com" title="Email"><img src="assets/icons/email-v2.svg" width="44" height="48" alt="Email" /></a>
   </p>
 
-  <img src="assets/divider.svg" width="100%" alt="" />
+  <img src="assets/divider-v2.svg" width="100%" alt="" />
 
   <!-- Animated Core Stack (Monochrome Obsidian Wave) -->
   <p>
-    <img src="assets/stack.svg" width="680" alt="Python, TypeScript, JavaScript, React, Node.js, PyTorch, Docker, Git" />
+    <img src="assets/stack-v2.svg" width="680" alt="Python, TypeScript, JavaScript, React, Node.js, PyTorch, Docker, Git" />
   </p>
 
-  <img src="assets/divider.svg" width="100%" alt="" />
+  <img src="assets/divider-v2.svg" width="100%" alt="" />
 
   <!-- Animated Activity & Language Dashboard -->
   <p>

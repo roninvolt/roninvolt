@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="840" height="22" viewBox="0 0 840 22" role="presentation">
   <defs>
-    <linearGradient id="base-line" x1="0%" y1="50%" x2="100%" y2="50%">
+    <linearGradient id="base-line" gradientUnits="userSpaceOnUse" x1="20" y1="11" x2="820" y2="11">
       <stop offset="0%" stop-color="#21262d" stop-opacity="0"/>
       <stop offset="20%" stop-color="#30363d" stop-opacity="0.85"/>
       <stop offset="50%" stop-color="#c4302b" stop-opacity="0.85"/>
@@ -61,7 +61,7 @@
       100% {{ transform: translateX(-300px); opacity: 0; }}
     }}
   </style>
-  <line x1="20" y1="11" x2="820" y2="11" stroke="url(#base-line)" stroke-width="1"/>
+  <rect x="20" y="10.4" width="800" height="1.2" rx="0.6" fill="url(#base-line)"/>
   <rect class="scan-r" x="420" y="10" width="95" height="2" rx="1" fill="url(#glint-r)" filter="url(#glow)"/>
   <rect class="scan-l" x="325" y="10" width="95" height="2" rx="1" fill="url(#glint-l)" filter="url(#glow)"/>
   <circle class="ripple" cx="420" cy="11" r="3.2" fill="none" stroke="#e5484d" stroke-width="1"/>
