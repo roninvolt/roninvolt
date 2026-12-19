@@ -11,30 +11,25 @@
     <img src="assets/avatar-animated.svg" alt="Volt (@roninvolt)" width="210" height="210" />
   </a>
 
-  <!-- Minimal Link Icons -->
+  <!-- Minimalist Social Icons -->
   <p>
-    <a href="https://roninvolt.vercel.app/" target="_blank">
-      <img src="https://img.shields.io/badge/PORTFOLIO-0d1117?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
-    </a>
-    <a href="https://youtu.be/DzGllFMvwy8" target="_blank">
-      <img src="https://img.shields.io/badge/TEDx_TALK-0d1117?style=for-the-badge&logo=youtube&logoColor=e5484d" alt="TEDx Talk" />
-    </a>
-    <a href="https://linkedin.com/in/varun-developer" target="_blank">
-      <img src="https://img.shields.io/badge/LINKEDIN-0d1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" />
-    </a>
-    <a href="https://zyo.lol/roninvolt" target="_blank">
-      <img src="https://img.shields.io/badge/ZYO_BIO-0d1117?style=for-the-badge&logo=linktree&logoColor=c4302b" alt="Zyo Bio" />
-    </a>
-    <a href="https://discord.gg/uUjqYU4dRp" target="_blank">
-      <img src="https://img.shields.io/badge/DISCORD-0d1117?style=for-the-badge&logo=discord&logoColor=5865F2" alt="Discord" />
-    </a>
-    <a href="mailto:kjvarunkrish@gmail.com">
-      <img src="https://img.shields.io/badge/EMAIL-0d1117?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" />
-    </a>
-    <a href="https://github.com/roninvolt?tab=followers">
-      <img src="https://img.shields.io/github/followers/roninvolt?style=for-the-badge&logo=github&logoColor=white&label=FOLLOWERS&color=c4302b&labelColor=0d1117" alt="Followers" />
-    </a>
-    <img src="https://komarev.com/ghpvc/?username=roninvolt&style=for-the-badge&label=VIEWS&color=c4302b&labelColor=0d1117" alt="Profile Views" />
+    <a href="https://roninvolt.vercel.app/" target="_blank" title="Portfolio"><img src="assets/icons/portfolio.svg" width="38" height="38" alt="Portfolio" /></a>
+    &nbsp;
+    <a href="https://youtu.be/DzGllFMvwy8" target="_blank" title="TEDx Talk"><img src="assets/icons/tedx.svg" width="38" height="38" alt="TEDx Talk" /></a>
+    &nbsp;
+    <a href="https://linkedin.com/in/varun-developer" target="_blank" title="LinkedIn"><img src="assets/icons/linkedin.svg" width="38" height="38" alt="LinkedIn" /></a>
+    &nbsp;
+    <a href="https://zyo.lol/roninvolt" target="_blank" title="Zyo Bio"><img src="assets/icons/zyo.svg" width="38" height="38" alt="Zyo Bio" /></a>
+    &nbsp;
+    <a href="https://discord.gg/uUjqYU4dRp" target="_blank" title="Discord"><img src="assets/icons/discord.svg" width="38" height="38" alt="Discord" /></a>
+    &nbsp;
+    <a href="mailto:kjvarunkrish@gmail.com" title="Email"><img src="assets/icons/email.svg" width="38" height="38" alt="Email" /></a>
+  </p>
+
+  <p>
+    <a href="https://github.com/roninvolt?tab=followers"><img src="https://img.shields.io/github/followers/roninvolt?style=flat-square&label=followers&color=c4302b&labelColor=11151c" alt="Followers" /></a>
+    &nbsp;
+    <img src="https://komarev.com/ghpvc/?username=roninvolt&style=flat-square&label=views&color=c4302b&labelColor=11151c" alt="Views" />
   </p>
 
   <img src="assets/divider.svg" width="100%" alt="" />
