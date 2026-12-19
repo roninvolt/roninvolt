@@ -21,12 +21,6 @@
     <a href="mailto:kjvarunkrish@gmail.com" title="Email"><img src="assets/icons/email.svg" width="36" height="36" alt="Email" /></a>
   </p>
 
-  <p>
-    <a href="https://github.com/roninvolt?tab=followers"><img src="https://img.shields.io/github/followers/roninvolt?style=flat-square&label=followers&color=262c36&labelColor=11151c" alt="Followers" /></a>
-    &nbsp;
-    <img src="https://komarev.com/ghpvc/?username=roninvolt&style=flat-square&label=views&color=262c36&labelColor=11151c" alt="Views" />
-  </p>
-
   <img src="assets/divider.svg" width="100%" alt="" />
 
   <!-- Core Stack (Monochrome Obsidian) -->
