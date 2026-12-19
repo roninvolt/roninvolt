@@ -36,7 +36,7 @@
 
   <!-- Tech Stack Icons Only -->
   <p>
-    <img src="https://skillicons.dev/icons?i=py,ts,js,pytorch,react,vite,tailwind,nodejs,fastapi,docker,nginx,postgres,mongodb,redis,git,linux&theme=dark&perline=8" alt="Tech Stack" />
+    <img src="https://skillicons.dev/icons?i=py,js,ts,react,nodejs,pytorch,docker,git&theme=dark&perline=8" alt="Tech Stack" />
   </p>
 
   <img src="assets/divider.svg" width="100%" alt="" />
