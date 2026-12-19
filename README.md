@@ -22,7 +22,10 @@
     <a href="https://linkedin.com/in/varun-developer" target="_blank">
       <img src="https://img.shields.io/badge/LINKEDIN-0d1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" />
     </a>
-    <a href="https://discord.com/invite/uUjqYU4dRp" target="_blank">
+    <a href="https://zyo.lol/roninvolt" target="_blank">
+      <img src="https://img.shields.io/badge/ZYO_BIO-0d1117?style=for-the-badge&logo=linktree&logoColor=c4302b" alt="Zyo Bio" />
+    </a>
+    <a href="https://discord.gg/uUjqYU4dRp" target="_blank">
       <img src="https://img.shields.io/badge/DISCORD-0d1117?style=for-the-badge&logo=discord&logoColor=5865F2" alt="Discord" />
     </a>
     <a href="mailto:kjvarunkrish@gmail.com">
