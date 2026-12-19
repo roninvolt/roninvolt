@@ -1,50 +1,94 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="680" height="44" viewBox="0 0 680 44" role="img" aria-label="Python, TypeScript, JavaScript, React, Node.js, PyTorch, Docker, Git">
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="48" viewBox="0 0 680 48" role="img" aria-label="Python, TypeScript, JavaScript, React, Node.js, PyTorch, Docker, Git">
+  <defs>
+    <filter id="dot-glow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="1.8" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <linearGradient id="sweep" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#e5484d" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#e5484d" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#e5484d" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
   <style>
     
-    .p0 { animation: wave 4.8s ease-in-out 0.0s infinite; }
-    .p1 { animation: wave 4.8s ease-in-out 0.35s infinite; }
-    .p2 { animation: wave 4.8s ease-in-out 0.7s infinite; }
-    .p3 { animation: wave 4.8s ease-in-out 1.05s infinite; }
-    .p4 { animation: wave 4.8s ease-in-out 1.4s infinite; }
-    .p5 { animation: wave 4.8s ease-in-out 1.75s infinite; }
-    .p6 { animation: wave 4.8s ease-in-out 2.1s infinite; }
-    .p7 { animation: wave 4.8s ease-in-out 2.45s infinite; }
-    .dot-p {
-      animation: dotPulse 2.8s ease-in-out infinite;
-    }
+    .p0 { animation: wave 3.4s ease-in-out 0.0s infinite; }
+    .t0 { animation: txt 3.4s ease-in-out 0.0s infinite; }
+    .p1 { animation: wave 3.4s ease-in-out 0.3s infinite; }
+    .t1 { animation: txt 3.4s ease-in-out 0.3s infinite; }
+    .p2 { animation: wave 3.4s ease-in-out 0.6s infinite; }
+    .t2 { animation: txt 3.4s ease-in-out 0.6s infinite; }
+    .p3 { animation: wave 3.4s ease-in-out 0.9s infinite; }
+    .t3 { animation: txt 3.4s ease-in-out 0.9s infinite; }
+    .p4 { animation: wave 3.4s ease-in-out 1.2s infinite; }
+    .t4 { animation: txt 3.4s ease-in-out 1.2s infinite; }
+    .p5 { animation: wave 3.4s ease-in-out 1.5s infinite; }
+    .t5 { animation: txt 3.4s ease-in-out 1.5s infinite; }
+    .p6 { animation: wave 3.4s ease-in-out 1.8s infinite; }
+    .t6 { animation: txt 3.4s ease-in-out 1.8s infinite; }
+    .p7 { animation: wave 3.4s ease-in-out 2.1s infinite; }
+    .t7 { animation: txt 3.4s ease-in-out 2.1s infinite; }
+    .dot-p { animation: dotPulse 2.2s ease-in-out infinite; }
+    .bar-sweep { animation: sweepX 4.2s ease-in-out infinite; }
     @keyframes wave {
-      0%, 70%, 100% { stroke: #262c36; fill: #11151c; }
-      35% { stroke: #c4302b; fill: #161b24; }
+      0%, 62%, 100% { stroke: #262c36; fill: #11151c; transform: translateY(0px); }
+      30% { stroke: #e5484d; fill: #18131a; transform: translateY(-1.8px); }
+    }
+    @keyframes txt {
+      0%, 62%, 100% { fill: #9ca3af; transform: translateY(0px); }
+      30% { fill: #f0f6fc; transform: translateY(-1.8px); }
     }
     @keyframes dotPulse {
-      0%, 100% { opacity: 0.65; }
+      0%, 100% { opacity: 0.55; }
       50% { opacity: 1; }
     }
+    @keyframes sweepX {
+      0% { transform: translateX(-180px); opacity: 0; }
+      20%, 80% { opacity: 1; }
+      100% { transform: translateX(740px); opacity: 0; }
+    }
   </style>
+  <rect class="bar-sweep" x="0" y="6" width="140" height="36" rx="18" fill="url(#sweep)"/>
   <g font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="500" letter-spacing="0.4" text-anchor="middle" dominant-baseline="central">
-    <rect class="p0" x="6" y="7" width="76" height="30" rx="15" fill="#11151c" stroke="#262c36" stroke-width="1"/>
-    <circle class="dot-p" cx="20" cy="22" r="2.6" fill="#c4302b"/>
-    <text x="48.0" y="22.5" fill="#d0d7de">Python</text>
-    <rect class="p1" x="90" y="7" width="96" height="30" rx="15" fill="#11151c" stroke="#262c36" stroke-width="1"/>
-    
-    <text x="138.0" y="22.5" fill="#d0d7de">TypeScript</text>
-    <rect class="p2" x="194" y="7" width="96" height="30" rx="15" fill="#11151c" stroke="#262c36" stroke-width="1"/>
-    
-    <text x="242.0" y="22.5" fill="#d0d7de">JavaScript</text>
-    <rect class="p3" x="298" y="7" width="68" height="30" rx="15" fill="#11151c" stroke="#262c36" stroke-width="1"/>
-    
-    <text x="332.0" y="22.5" fill="#d0d7de">React</text>
-    <rect class="p4" x="374" y="7" width="76" height="30" rx="15" fill="#11151c" stroke="#262c36" stroke-width="1"/>
-    
-    <text x="412.0" y="22.5" fill="#d0d7de">Node.js</text>
-    <rect class="p5" x="458" y="7" width="78" height="30" rx="15" fill="#11151c" stroke="#262c36" stroke-width="1"/>
-    <circle class="dot-p" cx="472" cy="22" r="2.6" fill="#c4302b"/>
-    <text x="501.0" y="22.5" fill="#d0d7de">PyTorch</text>
-    <rect class="p6" x="544" y="7" width="72" height="30" rx="15" fill="#11151c" stroke="#262c36" stroke-width="1"/>
-    
-    <text x="580.0" y="22.5" fill="#d0d7de">Docker</text>
-    <rect class="p7" x="624" y="7" width="50" height="30" rx="15" fill="#11151c" stroke="#262c36" stroke-width="1"/>
-    
-    <text x="649.0" y="22.5" fill="#d0d7de">Git</text>
+    <g class="g0">
+      <rect class="p0" x="6" y="9" width="76" height="30" rx="15" fill="#11151c" stroke="#262c36" stroke-width="1.2"/>
+      <circle class="dot-p" cx="20" cy="24" r="2.8" fill="#e5484d" filter="url(#dot-glow)"/>
+      <text class="t0" x="48.0" y="24.5" fill="#c9d1d9">Python</text>
+    </g>
+    <g class="g1">
+      <rect class="p1" x="90" y="9" width="96" height="30" rx="15" fill="#11151c" stroke="#262c36" stroke-width="1.2"/>
+      
+      <text class="t1" x="138.0" y="24.5" fill="#c9d1d9">TypeScript</text>
+    </g>
+    <g class="g2">
+      <rect class="p2" x="194" y="9" width="96" height="30" rx="15" fill="#11151c" stroke="#262c36" stroke-width="1.2"/>
+      
+      <text class="t2" x="242.0" y="24.5" fill="#c9d1d9">JavaScript</text>
+    </g>
+    <g class="g3">
+      <rect class="p3" x="298" y="9" width="68" height="30" rx="15" fill="#11151c" stroke="#262c36" stroke-width="1.2"/>
+      
+      <text class="t3" x="332.0" y="24.5" fill="#c9d1d9">React</text>
+    </g>
+    <g class="g4">
+      <rect class="p4" x="374" y="9" width="76" height="30" rx="15" fill="#11151c" stroke="#262c36" stroke-width="1.2"/>
+      
+      <text class="t4" x="412.0" y="24.5" fill="#c9d1d9">Node.js</text>
+    </g>
+    <g class="g5">
+      <rect class="p5" x="458" y="9" width="78" height="30" rx="15" fill="#11151c" stroke="#262c36" stroke-width="1.2"/>
+      <circle class="dot-p" cx="472" cy="24" r="2.8" fill="#e5484d" filter="url(#dot-glow)"/>
+      <text class="t5" x="501.0" y="24.5" fill="#c9d1d9">PyTorch</text>
+    </g>
+    <g class="g6">
+      <rect class="p6" x="544" y="9" width="72" height="30" rx="15" fill="#11151c" stroke="#262c36" stroke-width="1.2"/>
+      
+      <text class="t6" x="580.0" y="24.5" fill="#c9d1d9">Docker</text>
+    </g>
+    <g class="g7">
+      <rect class="p7" x="624" y="9" width="50" height="30" rx="15" fill="#11151c" stroke="#262c36" stroke-width="1.2"/>
+      
+      <text class="t7" x="649.0" y="24.5" fill="#c9d1d9">Git</text>
+    </g>
   </g>
 </svg>

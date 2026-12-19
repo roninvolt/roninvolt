@@ -1,22 +1,43 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="40" height="44" viewBox="0 0 40 44" role="img" aria-label="guns.lol">
+<svg xmlns="http://www.w3.org/2000/svg" width="44" height="48" viewBox="0 0 44 48" role="img" aria-label="guns.lol">
+  <defs>
+    <radialGradient id="aura" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#e5484d" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#0d1117" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="edge-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e5484d"/>
+      <stop offset="55%" stop-color="#262c36"/>
+      <stop offset="100%" stop-color="#c4302b"/>
+    </linearGradient>
+  </defs>
   <style>
     .tile {
-      animation: bob 4.2s ease-in-out 1.2s infinite;
+      animation: bob 3.2s ease-in-out 1.35s infinite;
     }
-    .edge {
-      animation: pulse 4.2s ease-in-out 1.2s infinite;
+    .halo {
+      animation: haloPulse 3.2s ease-in-out 1.35s infinite;
+    }
+    .tracer {
+      stroke-dasharray: 28 118;
+      animation: trace 3.8s linear 1.35s infinite;
     }
     @keyframes bob {
-      0%, 100% { transform: translateY(0px); }
-      50% { transform: translateY(-2.2px); }
+      0%, 100% { transform: translateY(1px); }
+      50% { transform: translateY(-3px); }
     }
-    @keyframes pulse {
-      0%, 100% { stroke: #262c36; }
-      50% { stroke: #c4302b; stroke-opacity: 0.72; }
+    @keyframes haloPulse {
+      0%, 100% { opacity: 0.15; }
+      50% { opacity: 0.85; }
+    }
+    @keyframes trace {
+      from { stroke-dashoffset: 146; }
+      to { stroke-dashoffset: 0; }
     }
   </style>
+  <circle class="halo" cx="22" cy="24" r="21" fill="url(#aura)"/>
   <g class="tile" transform="translate(0, 2)">
-    <rect class="edge" x="0.75" y="0.75" width="38.5" height="38.5" rx="10" fill="#11151c" stroke="#262c36" stroke-width="1.15"/>
-    <path d="M17 23L23 17M15.5 18.5L13.5 20.5C12.1 21.9 12.1 24.1 13.5 25.5C14.9 26.9 17.1 26.9 18.5 25.5L20.5 23.5M19.5 16.5L21.5 14.5C22.9 13.1 25.1 13.1 26.5 14.5C27.9 15.9 27.9 18.1 26.5 19.5L24.5 21.5" stroke="#e6edf3" stroke-width="1.7" stroke-linecap="round" fill="none"/>
+    <rect x="3" y="3" width="38" height="38" rx="10" fill="#11151c" stroke="#262c36" stroke-width="1.2"/>
+    <rect class="tracer" x="3" y="3" width="38" height="38" rx="10" fill="none" stroke="url(#edge-grad)" stroke-width="1.6" stroke-linecap="round"/>
+    <path d="M19 25L25 19M17.5 20.5L15.5 22.5C14.1 23.9 14.1 26.1 15.5 27.5C16.9 28.9 19.1 28.9 20.5 27.5L22.5 25.5M21.5 18.5L23.5 16.5C24.9 15.1 27.1 15.1 28.5 16.5C29.9 17.9 29.9 20.1 28.5 21.5L26.5 23.5" stroke="#f0f6fc" stroke-width="1.7" stroke-linecap="round" fill="none"/>
   </g>
 </svg>
